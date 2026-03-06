@@ -4,7 +4,7 @@
       "name": "hello",
       "version": "1.0.0",
       "description": "A simple hello world package",
-      "url": "hello-1.0.0.tar.gz"
+      "url": "https://nytrixlabs.github.io/npked-repo/packages/hello-1.0.0.tar.gz"
     }
   ]
 }
